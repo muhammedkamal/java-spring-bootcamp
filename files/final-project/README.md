@@ -2,7 +2,7 @@
 
 For the two weeks after Session 14, you build one REST API on your own, from an empty folder to a tested, secured system that starts with one command. On day 10 you demo it and answer questions about your own code.
 
-This guide is the contract. If it is not in here, it is not graded. If something is unclear, ask in the project channel before day 2.
+This guide is the contract. If it is not in here, it is not graded. **Team of two on ClinicBook (Rodaiana and Kamal):** read [clinicbook-team.md](clinicbook-team.md) too; it changes some of these rules for you. If something is unclear, ask in the project channel before day 2.
 
 - [1. The rules](#1-the-rules)
 - [2. Choose a project](#2-choose-a-project)
